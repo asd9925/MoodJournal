@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Journal</title>
+</head>
+<body>
+    <h1>Welcome to Mood Journal!</h1>
+    <h2>Track your mood throughout the day and we will store it for you to look back on.</h2>
+
+    <input id="mood-tracker" type="text"/>
+    <button id="button-mood">Log my Mood</button>
+    <div class="total-tracker">
+        <button id="get-tracker">What were my recent moods?</button>
+    </div>
+    <div id="mood-info"></div>
+
+    <h3>POST route to store data: /Mood</h3>
+    <h3> Get route to serve data: /getMood</h3>
+    <script src="app.js"></script>
+</body>
+</html>

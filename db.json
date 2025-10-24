@@ -1,0 +1,40 @@
+{
+  "moodTrackerData": [
+    {
+      "date": "Fri Oct 24 2025 15:36:45 GMT-0400 (Eastern Daylight Time)",
+      "mood": "annoyed"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:36:50 GMT-0400 (Eastern Daylight Time)",
+      "mood": "happy"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:36:55 GMT-0400 (Eastern Daylight Time)",
+      "mood": "confused"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:36:57 GMT-0400 (Eastern Daylight Time)",
+      "mood": "bright"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:37:08 GMT-0400 (Eastern Daylight Time)",
+      "mood": "moody"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:37:10 GMT-0400 (Eastern Daylight Time)",
+      "mood": "lit"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:37:13 GMT-0400 (Eastern Daylight Time)",
+      "mood": "medium"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:42:37 GMT-0400 (Eastern Daylight Time)",
+      "mood": "happy"
+    },
+    {
+      "date": "Fri Oct 24 2025 15:42:44 GMT-0400 (Eastern Daylight Time)",
+      "mood": "sad"
+    }
+  ]
+}
